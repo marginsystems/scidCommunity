@@ -1,4 +1,4 @@
-# Copyright (C) 2026 Mergestorm
+# Copyright (C) 2026 scidCommunity contributors
 # SPDX-License-Identifier: GPL-2.0-or-later
 #
 # version_check.tcl -- a build without release tags still gets a version.

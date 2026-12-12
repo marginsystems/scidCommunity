@@ -1,4 +1,4 @@
-# Copyright (C) 2026 Mergestorm
+# Copyright (C) 2026 scidCommunity contributors
 # SPDX-License-Identifier: GPL-2.0-or-later
 #
 # enginelist_search_paths.tcl -- where the default engines are looked for.
